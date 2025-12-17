@@ -1,0 +1,41 @@
+Dealers
+
+Name: DealerOne
+Contact: 0712345678
+Location: Colombo
+Items:
+Mouse, Logitech, 2500, 10
+Keyboard, HP, 3200, 5
+Monitor, Dell, 40000, 2
+
+Name: DealerTwo
+Contact: 0723456789
+Location: Galle
+Items:
+Printer, Canon, 15000, 3
+Speaker, JBL, 7000, 4
+Router, TP-Link, 3500, 2
+
+Name: DealerThree
+Contact: 0781234567
+Location: Kandy
+Items:
+Webcam, Logitech, 4500, 5
+UPS, APC, 10000, 2
+Cable, Belkin, 800, 20
+
+Name: DealerFour
+Contact: 0771234567
+Location: Jaffna
+Items:
+Headphones, Sony, 7500, 6
+SSD, Kingston, 9500, 3
+Mousepad, Razer, 2500, 10
+
+Name: DealerFive
+Contact: 0762345678
+Location: Negombo
+Items:
+Laptop, Asus, 120000, 1
+Adapter, Lenovo, 3500, 4
+Switch, D-Link, 6800, 3
